@@ -1,0 +1,1 @@
+Just a follow along of Andrej Karpathy's micrograd tutorial.
